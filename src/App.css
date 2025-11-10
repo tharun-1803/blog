@@ -4,4 +4,15 @@
     border-radius: 12px;
     margin: 40px;
     padding: 40px;
+
+}
+
+.notfound-image{
+    width: 250px;
+    height: 250px;
+}
+
+.notfound-heading{
+    font-family: "Roboto";
+    color: #3d3d3d;
 }
